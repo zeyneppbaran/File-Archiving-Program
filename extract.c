@@ -12,6 +12,11 @@ void extract(int argc, char *argv[]) {
         return;
     }
 
+    if (argc > 4) {
+        printf("Hata: Fazla parametre girildi!\n");
+        return;
+    }
+
     char *arsiv_dosya = argv[2];
     char *hedef_dizin = ".";
 
