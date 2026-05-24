@@ -77,7 +77,7 @@ File-Archiving-Program/
 
 ---
 
-## 🧪 Test Örnekleri
+## Test Örnekleri
 
 ```bash
 # Test dosyaları oluştur
