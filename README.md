@@ -96,6 +96,6 @@ cat cikti_klasor/t1.txt
 
 ---
 
-## 📄 Lisans
+## Lisans
 
 Bu proje Sakarya Üniversitesi Sistem Programlama dersi kapsamında geliştirilmiştir.
